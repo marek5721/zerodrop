@@ -1,8 +1,8 @@
 {
- "version": "1.1.1",
- "code": 5,
- "url": "ZeroDrop-Android-1.1.1.apk",
- "sha256": "a76417045c1fbfe7543a5a4d671d3d4a534c21ad33e197ce5ed50a27fbfe8d4a",
+ "version": "1.1.2",
+ "code": 6,
+ "url": "ZeroDrop-Android-1.1.2.apk",
+ "sha256": "e2203ed4b73e3819dc429af1dc4f2997c54642b8495a829454555326b3a8d63c",
  "size": 34515143,
- "notes": "Opravy chyb: film se už nezasekne, když v něm chybí zvuk, a další drobnosti."
+ "notes": "Hlasitost ukazuje jen čistý proužek bez procent."
 }

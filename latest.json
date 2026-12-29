@@ -1,5 +1,5 @@
 {
- "version": "1.6.4",
- "url": "ZeroDrop-aktualizace-1.6.4.kup",
- "notes": "Aktualizace se odteď stahují a instalují samy z internetu."
+ "version": "1.6.5",
+ "url": "ZeroDrop-aktualizace-1.6.5.kup",
+ "notes": "Hlasitost ukazuje jen čistý proužek bez procent a každé video začíná na 100 %."
 }
