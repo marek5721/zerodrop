@@ -1,5 +1,5 @@
 {
- "version": "1.6.5",
- "url": "ZeroDrop-aktualizace-1.6.5.kup",
- "notes": "Hlasitost ukazuje jen čistý proužek bez procent a každé video začíná na 100 %."
+ "version": "1.6.6",
+ "url": "ZeroDrop-aktualizace-1.6.6.kup",
+ "notes": "Titulky z filmu naskočí skoro hned, i u velkých souborů."
 }
