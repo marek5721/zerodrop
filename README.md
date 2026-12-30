@@ -8,7 +8,7 @@ Přehrávač pro vlastní filmy a seriály uložené v počítači nebo na disku
 |---|---|
 | **Windows 10 a 11** | [ZeroDrop-Windows.zip](https://github.com/marek5721/zerodrop/releases/latest/download/ZeroDrop-Windows.zip) (285 MB) |
 | **Debian 13** | [ZeroDrop-Debian.deb](https://github.com/marek5721/zerodrop/releases/latest/download/ZeroDrop-Debian.deb) (165 MB) |
-| **Android 6 a novější** | [ZeroDrop-Android-1.1.3.apk](https://github.com/marek5721/zerodrop/raw/main/ZeroDrop-Android-1.1.3.apk) (33 MB) |
+| **Android 6 a novější** | [ZeroDrop-Android-1.1.4.apk](https://github.com/marek5721/zerodrop/raw/main/ZeroDrop-Android-1.1.4.apk) (33 MB) |
 
 ### Windows
 1. Stažený zip rozbal, třeba do `C:\ZeroDrop`.
