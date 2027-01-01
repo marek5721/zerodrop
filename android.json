@@ -1,8 +1,8 @@
 {
- "version": "1.1.4",
- "code": 8,
- "url": "ZeroDrop-Android-1.1.4.apk",
- "sha256": "dbac17e67145d7735d5351334c27a5e7a58177d24a51f1c6210f257582b9f685",
- "size": 34515143,
- "notes": "Oprava pádu při odchodu z videa (domů, zhasnutí displeje)."
+ "version": "1.1.5",
+ "code": 9,
+ "url": "ZeroDrop-Android-1.1.5.apk",
+ "sha256": "d8e58b94a74c68e4236884cfc84967a6fc54ae182baa459ebeea339154911372",
+ "size": 34519239,
+ "notes": "Titulky ze složky s filmem se zapnou samy, i když se jmenují jinak."
 }

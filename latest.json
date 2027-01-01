@@ -1,5 +1,5 @@
 {
- "version": "1.6.6",
- "url": "ZeroDrop-aktualizace-1.6.6.kup",
- "notes": "Titulky z filmu naskočí skoro hned, i u velkých souborů."
+ "version": "1.6.7",
+ "url": "ZeroDrop-aktualizace-1.6.7.kup",
+ "notes": "Titulky ze složky s filmem se zapnou samy, i když se jmenují jinak."
 }
