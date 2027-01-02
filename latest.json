@@ -1,5 +1,5 @@
 {
- "version": "1.6.7",
- "url": "ZeroDrop-aktualizace-1.6.7.kup",
- "notes": "Titulky ze složky s filmem se zapnou samy, i když se jmenují jinak."
+ "version": "1.6.8",
+ "url": "ZeroDrop-aktualizace-1.6.8.kup",
+ "notes": "Správné názvy seriálů i ve společné složce, díl už sám nepřeskočí na další a oranžová značka ukáže, když se převádí obraz."
 }
