@@ -1,8 +1,8 @@
 {
- "version": "1.1.5",
- "code": 9,
- "url": "ZeroDrop-Android-1.1.5.apk",
- "sha256": "d8e58b94a74c68e4236884cfc84967a6fc54ae182baa459ebeea339154911372",
+ "version": "1.1.6",
+ "code": 10,
+ "url": "ZeroDrop-Android-1.1.6.apk",
+ "sha256": "48ff88535b0b2612d926fa4b00e50320a82fa99ffd2e75abdf67ebb864f5282f",
  "size": 34519239,
- "notes": "Titulky ze složky s filmem se zapnou samy, i když se jmenují jinak."
+ "notes": "Titulky: velmi krátké zůstanou o chvilku déle a najednou se jich ukáže až šest."
 }

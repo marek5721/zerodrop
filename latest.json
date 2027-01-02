@@ -1,5 +1,5 @@
 {
- "version": "1.6.8",
- "url": "ZeroDrop-aktualizace-1.6.8.kup",
- "notes": "Správné názvy seriálů i ve společné složce, díl už sám nepřeskočí na další a oranžová značka ukáže, když se převádí obraz."
+ "version": "1.6.9",
+ "url": "ZeroDrop-aktualizace-1.6.9.kup",
+ "notes": "Titulky se při rychlém dialogu už neztratí a dva prsty dolů na touchpadu ztlumí zvuk."
 }
